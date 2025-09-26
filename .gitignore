@@ -1,0 +1,10 @@
+
+
+# Virtual environments
+.env
+.history
+.serena
+
+# Added by cargo
+
+/target
